@@ -17,17 +17,6 @@ const year = new Date().getFullYear()
       </div>
 
       <div>
-        <h3 class="font-semibold text-white">Kategori Populer</h3>
-        <ul class="mt-3 grid grid-cols-2 gap-2 text-sm">
-          <li v-for="item in categories" :key="item.nama">
-            <router-link :to="{ path: '/destinasi', query: { kategori: item.nama } }" class="hover:text-amber-300">
-              {{ item.nama }}
-            </router-link>
-          </li>
-        </ul>
-      </div>
-
-      <div>
         <h3 class="font-semibold text-white">Hubungi Kami</h3>
         <ul class="mt-3 space-y-2 text-sm">
           <li><i class="fa-solid fa-location-dot mr-2 w-4"></i> Balikpapan, Kalimantan Timur</li>
